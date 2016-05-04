@@ -8,7 +8,9 @@ Esta compuesto por los header, nav, div, footer,etc.
 Se posiciona un bloque sobre otro.
 
 Bloque1
+
 Bloque2
+
 Bloque3
 
 ### Inline bloque
