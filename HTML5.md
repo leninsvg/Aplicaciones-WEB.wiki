@@ -1,0 +1,7 @@
+# Componentes
+
+### Estructura
+
+### Estilo
+
+### Funcionalidad
