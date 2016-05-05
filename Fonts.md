@@ -1,4 +1,4 @@
-Sirve para almacenar Stilos de Letra personalizados a traves de los cules se dara un estilo personalizado a una pagina web.
+Sirve para usar estilos de Letra personalizados. A través de estos se dará un estilo personalizado a una pagina web.
 
 ### Adquisición
  
