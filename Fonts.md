@@ -22,12 +22,12 @@ En este link suben el archivo.ttf que les gusto, y a partir de este generan un s
 
 Para su uso se tiene que realizar dos pasos.
 
-1. Importar en su pagina HTML5 el estilo **stylesheet.css**
+Importar en su pagina HTML5 el estilo **stylesheet.css**
 
     <link rel="stylesheet" href="../Font/stylesheet.css" />
 
 
-1. El archivo stylesheet.css del font tiene una estructura similar a la siguiente:
+El archivo stylesheet.css del font tiene una estructura similar a la siguiente:
 
 	@font-face {
 		font-family: 'alleritalic';
