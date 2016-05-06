@@ -13,7 +13,9 @@ Para la instalacion es nesesario descargar un servidor web y el ide de desarroll
  
  C:\xampp\htdocs
 
-### IDE de Desarrllo
+## IDE de Desarrllo
+
+### Pasos
 
 1. Descargar Sublime Text desde  el siguiente link: 
 
