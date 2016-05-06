@@ -1,4 +1,3 @@
-# Instalacion
 
 Para la instalacion es nesesario descargar un servidor web y el ide de desarrollo.
 
