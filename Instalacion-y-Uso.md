@@ -22,3 +22,7 @@ Para la instalacion es nesesario descargar un servidor web y el ide de desarroll
  https://www.sublimetext.com/
 
 1. Instalar
+
+## Uso
+
+Para empezar a crear paginas web o utilizarlas es necesario que su contenido se ubique en  **C:\xampp\htdocs**.
